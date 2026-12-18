@@ -212,6 +212,39 @@ export default function LandingPage() {
             </button>
           )}
         </nav>
+
+        <section aria-labelledby="shared-documents-title" className="bg-white rounded-[2rem] p-6 shadow-md border border-slate-200">
+          <h2 id="shared-documents-title" className="text-sm font-black text-slate-800 mb-4">공유 문서</h2>
+          <a
+            href="https://docs.google.com/spreadsheets/d/1LDEyOTt2fiYGBHRdb5tHAjfQceFv17DhIJN0bgbVe08/edit?gid=780048138#gid=780048138"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-between gap-3 rounded-2xl bg-blue-50 border border-blue-100 p-4 text-sm font-bold text-blue-700 hover:bg-blue-100 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+          >
+            <span>재단 지원금 신청</span>
+            <span className="shrink-0 text-xs">새 탭 ↗</span>
+          </a>
+          <h3 className="text-xs font-bold text-slate-500 mt-5 mb-2">기타 공유문서 및 페이지</h3>
+          <ul className="space-y-2">
+            {[
+              { name: '망막 컨퍼런스', href: 'https://docs.google.com/spreadsheets/d/1vamWMlEL5b2r5NAEORjaVkyIzGJ5YrILud2Ak-becJE/edit?gid=0#gid=0' },
+              { name: '망막 스탭 ID/PWD', href: 'https://docs.google.com/spreadsheets/d/1dIfYZNDF1Ra5dI9oQhxoxqncoV9jwhJIjaXgMp1qs0Y/edit?gid=0#gid=0' },
+              { name: '보험심사실 sharepoint', href: 'https://paikhospital.sharepoint.com/sites/kidogu/Lists/List1/AllItems.aspx' },
+            ].map(link => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-3 rounded-xl bg-slate-50 p-4 text-sm font-bold text-slate-700 hover:bg-slate-100 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                >
+                  <span>{link.name}</span>
+                  <span className="shrink-0 text-xs text-slate-500">새 탭 ↗</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
 
       <footer className="mt-16 text-center space-y-4">
