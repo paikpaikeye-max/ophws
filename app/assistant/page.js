@@ -490,7 +490,6 @@ const INSURANCE_GUIDE = {
             <p><strong>4. 산정특례:</strong> 급여 적용 시 약제비·시술료 본인부담률 7% (2026년 12월 1일 진료분부터)</p>
             <p><strong>5. 시력 기준:</strong> 5차 투여부터 교정시력 0.1 이하 급여 불가</p>
             <p><strong>6. 최소 간격(허가사항):</strong> Ranibizumab, Aflibercept 2mg, Aflibercept 8mg(HD Eylea), Faricimab(Vabysmo): 4주 / Brolucizumab(12주/재발 시 8주)</p>
-            <p className="text-indigo-600 text-xs">* Vabysmo는 초기 치료 이후에도 질병 활성에 따라 4주 간격 투여가 필요할 수 있으며, HD Eylea는 시력·해부학적 검사결과 악화 시 유지요법 간격을 최소 4주까지 단축할 수 있습니다. 급여 인정은 별도 급여요건 충족이 필요합니다.</p>
             <p className="text-indigo-600 text-xs mt-1">* Faricimab 예외: 3차 후 효과 있으나 fluid 잔존 시 4차 loading 가능</p>
         </div>
     ),

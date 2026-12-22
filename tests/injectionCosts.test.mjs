@@ -50,7 +50,8 @@ test('actual cost component renders the new amount, 7% explanation, and four-wee
   assert.ok(html.includes('57,407원') && html.includes('64,347원'));
   assert.ok(html.includes('본인부담률 7%'));
   assert.ok(html.includes('Aflibercept 8mg(HD Eylea), Faricimab(Vabysmo): 4주'));
-  assert.ok(html.includes('최소 간격(허가사항)') && html.includes('별도 급여요건'));
+  assert.ok(html.includes('최소 간격(허가사항)'));
+  assert.ok(!html.includes('Vabysmo는 초기 치료 이후에도'));
   assert.ok(!html.includes('Faricimab(8주)'));
   assert.ok(source.includes('HbA1c ≤ 10%'));
   assert.ok(source.includes('5차 투여부터 교정시력 0.1 이하'));
